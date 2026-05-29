@@ -1,0 +1,51 @@
+svr   fykk,,,,bvmy.back-button {
+  position: absolute;
+  top: 130px; /* Below the logo */
+  left: 140px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 999px;
+  padding: 8px 24px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 2000;
+}
+
+.back-button.light {
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.back-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateX(-5px);
+}
+
+.back-button.light:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1500px) {
+  .back-button {
+    left: 100px;
+    top: 110px;
+    padding: 6px 18px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .back-button {
+    left: 60px;
+    top: 100px;
+  }
+}
